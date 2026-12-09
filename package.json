@@ -9,9 +9,13 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "deploy": "wrangler deploy",
     "astro": "astro"
   },
   "dependencies": {
     "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "wrangler": "^4.172.1"
   }
 }
