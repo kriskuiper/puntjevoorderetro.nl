@@ -1,0 +1,15 @@
+---
+export const prerender = false;
+
+import DefaultLayout from "@/layouts/default.astro";
+
+const data = {
+    name: "Retro detail page",
+};
+
+const { id } = Astro.params;
+---
+
+<DefaultLayout title={data.name}>
+    <h1>{data.name} id: {id}</h1>
+</DefaultLayout>
